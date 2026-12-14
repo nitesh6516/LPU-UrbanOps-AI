@@ -1,0 +1,60 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "IdentityAndReadOnlyMonitoring",
+      "Effect": "Allow",
+      "Action": [
+        "sts:GetCallerIdentity",
+        "ec2:DescribeInstances",
+        "ec2:DescribeInstanceStatus",
+        "ec2:DescribeRegions",
+        "cloudwatch:GetMetricData",
+        "cloudwatch:GetMetricStatistics",
+        "cloudwatch:ListMetrics",
+        "cloudwatch:DescribeAlarms",
+        "logs:DescribeLogGroups"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "S3ListAndSecurityAuditOnArchiveBucket",
+      "Effect": "Allow",
+      "Action": [
+        "s3:ListBucket",
+        "s3:GetBucketLocation",
+        "s3:GetEncryptionConfiguration",
+        "s3:GetBucketPublicAccessBlock"
+      ],
+      "Resource": "arn:aws:s3:::REPLACE_WITH_YOUR_URBANOPS_BUCKET"
+    },
+    {
+      "Sid": "S3PrefixScopedCampusArchivesOnly",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject",
+        "s3:PutObject"
+      ],
+      "Resource": [
+        "arn:aws:s3:::REPLACE_WITH_YOUR_URBANOPS_BUCKET/sensor-data/*",
+        "arn:aws:s3:::REPLACE_WITH_YOUR_URBANOPS_BUCKET/reports/*",
+        "arn:aws:s3:::REPLACE_WITH_YOUR_URBANOPS_BUCKET/historical-monitoring/*"
+      ]
+    },
+    {
+      "Sid": "CloudWatchApplicationLogsScoped",
+      "Effect": "Allow",
+      "Action": [
+        "logs:DescribeLogStreams",
+        "logs:CreateLogStream",
+        "logs:PutLogEvents",
+        "logs:GetLogEvents",
+        "logs:FilterLogEvents"
+      ],
+      "Resource": [
+        "arn:aws:logs:ap-south-1:REPLACE_WITH_ACCOUNT_ID:log-group:/lpu-urbanops-ai/application",
+        "arn:aws:logs:ap-south-1:REPLACE_WITH_ACCOUNT_ID:log-group:/lpu-urbanops-ai/application:*"
+      ]
+    }
+  ]
+}
