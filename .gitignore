@@ -1,0 +1,48 @@
+# General
+node_modules/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+
+# AWS & Secrets (never commit credentials or local runtime state)
+.aws/
+*.pem
+*.key
+backend/trained_models/simulated_s3_store.json
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.terraform.lock.hcl
+*.tfvars
+!terraform/terraform.tfvars.example
+
+# Docker
+*.env
+Dockerfile
+docker-compose.yml
+
+# Build artifacts
+build/
+dist/
+.dist/
+out/
+
+# Netlify
+.netlify
+.netlify/
+
+# IDE / editor
+.vscode/
+.idea/
