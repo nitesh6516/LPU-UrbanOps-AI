@@ -1,0 +1,943 @@
+[
+  {
+    "key": "sensor-data/lpu-campus-sensor-data-20261214T210955Z.json",
+    "category": "sensor-data",
+    "last_modified": "2026-12-14T21:09:55Z",
+    "storage_class": "STANDARD",
+    "encryption": "AES256",
+    "payload": {
+      "project": "LPU UrbanOps AI",
+      "category": "sensor-data",
+      "generated_at": "2026-12-14T21:09:55Z",
+      "generated_by": "admin",
+      "region": "ap-south-1",
+      "note": "e2e test",
+      "summary": {
+        "campus_segments": 12,
+        "telemetry_records_exported": 60
+      },
+      "segments": [
+        {
+          "id": 1,
+          "name": "Segment 1",
+          "description": "Demo segment 1"
+        },
+        {
+          "id": 2,
+          "name": "Segment 2",
+          "description": "Demo segment 2"
+        },
+        {
+          "id": 3,
+          "name": "Segment 3",
+          "description": "Demo segment 3"
+        },
+        {
+          "id": 4,
+          "name": "Segment 4",
+          "description": "Demo segment 4"
+        },
+        {
+          "id": 5,
+          "name": "Segment 5",
+          "description": "Demo segment 5"
+        },
+        {
+          "id": 6,
+          "name": "Segment 6",
+          "description": "Demo segment 6"
+        },
+        {
+          "id": 7,
+          "name": "Segment 7",
+          "description": "Demo segment 7"
+        },
+        {
+          "id": 8,
+          "name": "Segment 8",
+          "description": "Demo segment 8"
+        },
+        {
+          "id": 9,
+          "name": "Segment 9",
+          "description": "Demo segment 9"
+        },
+        {
+          "id": 10,
+          "name": "Segment 10",
+          "description": "Demo segment 10"
+        },
+        {
+          "id": 11,
+          "name": "Segment 11",
+          "description": "Demo segment 11"
+        },
+        {
+          "id": 12,
+          "name": "Segment 12",
+          "description": "Demo segment 12"
+        }
+      ],
+      "telemetry": [
+        {
+          "segment_id": 10,
+          "metric": "network_latency",
+          "value": 171.67,
+          "timestamp": "2026-12-14T21:09:55.286640"
+        },
+        {
+          "segment_id": 5,
+          "metric": "occupancy",
+          "value": 107.04,
+          "timestamp": "2026-12-14T21:09:50.461581"
+        },
+        {
+          "segment_id": 2,
+          "metric": "network_latency",
+          "value": 154.99,
+          "timestamp": "2026-12-14T21:09:48.334781"
+        },
+        {
+          "segment_id": 12,
+          "metric": "electricity",
+          "value": 449.98,
+          "timestamp": "2026-12-14T21:09:45.121221"
+        },
+        {
+          "segment_id": 2,
+          "metric": "occupancy",
+          "value": 105.38,
+          "timestamp": "2026-12-14T21:09:40.294962"
+        },
+        {
+          "segment_id": 3,
+          "metric": "occupancy",
+          "value": 35.29,
+          "timestamp": "2026-12-14T21:09:37.865562"
+        },
+        {
+          "segment_id": 5,
+          "metric": "temperature",
+          "value": 21.53,
+          "timestamp": "2026-12-14T21:09:33.270434"
+        },
+        {
+          "segment_id": 5,
+          "metric": "occupancy",
+          "value": 87.0,
+          "timestamp": "2026-12-14T21:09:28.273803"
+        },
+        {
+          "segment_id": 7,
+          "metric": "occupancy",
+          "value": 12.32,
+          "timestamp": "2026-12-14T21:09:25.387513"
+        },
+        {
+          "segment_id": 5,
+          "metric": "temperature",
+          "value": 17.96,
+          "timestamp": "2026-12-14T21:09:22.051234"
+        },
+        {
+          "segment_id": 9,
+          "metric": "network_latency",
+          "value": 31.03,
+          "timestamp": "2026-12-14T21:09:18.120280"
+        },
+        {
+          "segment_id": 2,
+          "metric": "occupancy",
+          "value": 58.87,
+          "timestamp": "2026-12-14T21:09:14.399905"
+        },
+        {
+          "segment_id": 9,
+          "metric": "network_latency",
+          "value": 138.96,
+          "timestamp": "2026-12-14T21:08:29.386445"
+        },
+        {
+          "segment_id": 3,
+          "metric": "electricity",
+          "value": 429.89,
+          "timestamp": "2026-12-14T21:08:24.476416"
+        },
+        {
+          "segment_id": 7,
+          "metric": "electricity",
+          "value": 440.59,
+          "timestamp": "2026-12-14T21:08:19.780115"
+        },
+        {
+          "segment_id": 3,
+          "metric": "network_latency",
+          "value": 152.6,
+          "timestamp": "2026-12-14T21:08:16.716589"
+        },
+        {
+          "segment_id": 1,
+          "metric": "network_latency",
+          "value": 35.61,
+          "timestamp": "2026-12-14T21:08:14.496522"
+        },
+        {
+          "segment_id": 1,
+          "metric": "temperature",
+          "value": 22.45,
+          "timestamp": "2026-12-14T21:08:09.570690"
+        },
+        {
+          "segment_id": 12,
+          "metric": "electricity",
+          "value": 372.74,
+          "timestamp": "2026-12-14T21:08:07.353043"
+        },
+        {
+          "segment_id": 8,
+          "metric": "occupancy",
+          "value": 176.47,
+          "timestamp": "2026-12-14T21:08:03.295865"
+        },
+        {
+          "segment_id": 9,
+          "metric": "occupancy",
+          "value": 153.98,
+          "timestamp": "2026-12-14T21:07:59.257018"
+        },
+        {
+          "segment_id": 8,
+          "metric": "occupancy",
+          "value": 128.54,
+          "timestamp": "2026-12-14T21:07:55.630532"
+        },
+        {
+          "segment_id": 1,
+          "metric": "network_latency",
+          "value": 45.88,
+          "timestamp": "2026-12-14T21:07:53.505152"
+        },
+        {
+          "segment_id": 3,
+          "metric": "electricity",
+          "value": 450.63,
+          "timestamp": "2026-12-14T21:07:49.148782"
+        },
+        {
+          "segment_id": 11,
+          "metric": "occupancy",
+          "value": 95.6,
+          "timestamp": "2026-12-14T21:07:45.831351"
+        },
+        {
+          "segment_id": 7,
+          "metric": "occupancy",
+          "value": 132.75,
+          "timestamp": "2026-12-14T21:07:42.276989"
+        },
+        {
+          "segment_id": 11,
+          "metric": "electricity",
+          "value": 148.67,
+          "timestamp": "2026-12-14T21:07:39.512616"
+        },
+        {
+          "segment_id": 12,
+          "metric": "electricity",
+          "value": 447.41,
+          "timestamp": "2026-12-14T21:07:36.652968"
+        },
+        {
+          "segment_id": 2,
+          "metric": "temperature",
+          "value": 24.52,
+          "timestamp": "2026-12-14T21:07:32.490221"
+        },
+        {
+          "segment_id": 12,
+          "metric": "electricity",
+          "value": 336.62,
+          "timestamp": "2026-12-14T21:07:29.112494"
+        },
+        {
+          "segment_id": 4,
+          "metric": "occupancy",
+          "value": 26.74,
+          "timestamp": "2026-12-14T21:07:24.496799"
+        },
+        {
+          "segment_id": 8,
+          "metric": "network_latency",
+          "value": 44.0,
+          "timestamp": "2026-12-14T21:07:22.001697"
+        },
+        {
+          "segment_id": 5,
+          "metric": "occupancy",
+          "value": 102.0,
+          "timestamp": "2026-12-14T21:07:17.453912"
+        },
+        {
+          "segment_id": 12,
+          "metric": "network_latency",
+          "value": 13.15,
+          "timestamp": "2026-12-14T21:07:12.589025"
+        },
+        {
+          "segment_id": 12,
+          "metric": "occupancy",
+          "value": 194.03,
+          "timestamp": "2026-12-14T21:07:08.031433"
+        },
+        {
+          "segment_id": 7,
+          "metric": "occupancy",
+          "value": 84.21,
+          "timestamp": "2026-12-14T21:07:04.011921"
+        },
+        {
+          "segment_id": 4,
+          "metric": "network_latency",
+          "value": 85.04,
+          "timestamp": "2026-12-14T21:06:59.217116"
+        },
+        {
+          "segment_id": 7,
+          "metric": "temperature",
+          "value": 20.43,
+          "timestamp": "2026-12-14T21:06:54.591970"
+        },
+        {
+          "segment_id": 11,
+          "metric": "occupancy",
+          "value": 197.5,
+          "timestamp": "2026-12-14T21:06:50.158737"
+        },
+        {
+          "segment_id": 12,
+          "metric": "network_latency",
+          "value": 19.27,
+          "timestamp": "2026-12-14T21:06:45.805911"
+        },
+        {
+          "segment_id": 4,
+          "metric": "electricity",
+          "value": 310.7,
+          "timestamp": "2026-12-14T21:06:41.576369"
+        },
+        {
+          "segment_id": 8,
+          "metric": "temperature",
+          "value": 19.09,
+          "timestamp": "2026-12-14T21:06:38.203716"
+        },
+        {
+          "segment_id": 9,
+          "metric": "occupancy",
+          "value": 6.72,
+          "timestamp": "2026-12-14T21:06:33.461185"
+        },
+        {
+          "segment_id": 10,
+          "metric": "network_latency",
+          "value": 145.96,
+          "timestamp": "2026-12-14T21:06:28.885433"
+        },
+        {
+          "segment_id": 8,
+          "metric": "network_latency",
+          "value": 108.46,
+          "timestamp": "2026-12-14T21:06:23.871309"
+        },
+        {
+          "segment_id": 9,
+          "metric": "occupancy",
+          "value": 15.33,
+          "timestamp": "2026-12-14T21:06:19.541213"
+        },
+        {
+          "segment_id": 8,
+          "metric": "occupancy",
+          "value": 141.71,
+          "timestamp": "2026-12-14T21:06:14.728528"
+        },
+        {
+          "segment_id": 7,
+          "metric": "temperature",
+          "value": 24.6,
+          "timestamp": "2026-12-14T21:06:11.546688"
+        },
+        {
+          "segment_id": 4,
+          "metric": "temperature",
+          "value": 27.25,
+          "timestamp": "2026-12-14T21:06:09.187267"
+        },
+        {
+          "segment_id": 6,
+          "metric": "occupancy",
+          "value": 62.04,
+          "timestamp": "2026-12-14T21:06:07.052608"
+        },
+        {
+          "segment_id": 11,
+          "metric": "electricity",
+          "value": 47.63,
+          "timestamp": "2026-12-14T21:06:03.329363"
+        },
+        {
+          "segment_id": 5,
+          "metric": "network_latency",
+          "value": 37.23,
+          "timestamp": "2026-12-14T21:05:59.352565"
+        },
+        {
+          "segment_id": 1,
+          "metric": "occupancy",
+          "value": 109.1,
+          "timestamp": "2026-12-14T21:05:56.246272"
+        },
+        {
+          "segment_id": 10,
+          "metric": "occupancy",
+          "value": 78.2,
+          "timestamp": "2026-12-14T21:05:53.166836"
+        },
+        {
+          "segment_id": 5,
+          "metric": "occupancy",
+          "value": 100.48,
+          "timestamp": "2026-12-14T21:05:50.358231"
+        },
+        {
+          "segment_id": 2,
+          "metric": "occupancy",
+          "value": 23.98,
+          "timestamp": "2026-12-14T21:05:47.801582"
+        },
+        {
+          "segment_id": 1,
+          "metric": "occupancy",
+          "value": 124.97,
+          "timestamp": "2026-12-14T21:05:43.777090"
+        },
+        {
+          "segment_id": 8,
+          "metric": "electricity",
+          "value": 487.77,
+          "timestamp": "2026-12-14T21:05:41.639641"
+        },
+        {
+          "segment_id": 8,
+          "metric": "temperature",
+          "value": 23.51,
+          "timestamp": "2026-12-14T21:05:38.079751"
+        },
+        {
+          "segment_id": 4,
+          "metric": "network_latency",
+          "value": 190.86,
+          "timestamp": "2026-12-14T21:05:35.365008"
+        }
+      ]
+    }
+  },
+  {
+    "key": "reports/lpu-campus-reports-20261214T210515Z.json",
+    "category": "reports",
+    "last_modified": "2026-12-14T21:05:15Z",
+    "storage_class": "STANDARD",
+    "encryption": "AES256",
+    "payload": {
+      "project": "LPU UrbanOps AI",
+      "category": "reports",
+      "generated_at": "2026-12-14T21:05:15Z",
+      "generated_by": "admin",
+      "region": "ap-south-1",
+      "note": "smoke test",
+      "summary": {
+        "campus_segments": 12,
+        "telemetry_records_exported": 60
+      },
+      "segments": [
+        {
+          "id": 1,
+          "name": "Segment 1",
+          "description": "Demo segment 1"
+        },
+        {
+          "id": 2,
+          "name": "Segment 2",
+          "description": "Demo segment 2"
+        },
+        {
+          "id": 3,
+          "name": "Segment 3",
+          "description": "Demo segment 3"
+        },
+        {
+          "id": 4,
+          "name": "Segment 4",
+          "description": "Demo segment 4"
+        },
+        {
+          "id": 5,
+          "name": "Segment 5",
+          "description": "Demo segment 5"
+        },
+        {
+          "id": 6,
+          "name": "Segment 6",
+          "description": "Demo segment 6"
+        },
+        {
+          "id": 7,
+          "name": "Segment 7",
+          "description": "Demo segment 7"
+        },
+        {
+          "id": 8,
+          "name": "Segment 8",
+          "description": "Demo segment 8"
+        },
+        {
+          "id": 9,
+          "name": "Segment 9",
+          "description": "Demo segment 9"
+        },
+        {
+          "id": 10,
+          "name": "Segment 10",
+          "description": "Demo segment 10"
+        },
+        {
+          "id": 11,
+          "name": "Segment 11",
+          "description": "Demo segment 11"
+        },
+        {
+          "id": 12,
+          "name": "Segment 12",
+          "description": "Demo segment 12"
+        }
+      ],
+      "telemetry": [
+        {
+          "segment_id": 3,
+          "metric": "network_latency",
+          "value": 137.92,
+          "timestamp": "2026-12-14T21:05:12.307075"
+        },
+        {
+          "segment_id": 9,
+          "metric": "electricity",
+          "value": 153.66,
+          "timestamp": "2026-12-14T21:05:07.602314"
+        },
+        {
+          "segment_id": 8,
+          "metric": "temperature",
+          "value": 28.58,
+          "timestamp": "2026-12-14T21:05:04.479627"
+        },
+        {
+          "segment_id": 1,
+          "metric": "temperature",
+          "value": 18.05,
+          "timestamp": "2026-12-14T21:04:59.789974"
+        },
+        {
+          "segment_id": 4,
+          "metric": "network_latency",
+          "value": 115.78,
+          "timestamp": "2026-12-14T21:04:56.831317"
+        },
+        {
+          "segment_id": 12,
+          "metric": "electricity",
+          "value": 69.14,
+          "timestamp": "2026-12-14T21:04:53.526745"
+        },
+        {
+          "segment_id": 12,
+          "metric": "temperature",
+          "value": 18.09,
+          "timestamp": "2026-12-14T21:04:50.383964"
+        },
+        {
+          "segment_id": 9,
+          "metric": "temperature",
+          "value": 21.85,
+          "timestamp": "2026-12-14T21:04:46.142754"
+        },
+        {
+          "segment_id": 5,
+          "metric": "network_latency",
+          "value": 74.87,
+          "timestamp": "2026-12-14T21:04:42.607118"
+        },
+        {
+          "segment_id": 3,
+          "metric": "electricity",
+          "value": 472.48,
+          "timestamp": "2026-12-14T21:04:37.612550"
+        },
+        {
+          "segment_id": 8,
+          "metric": "temperature",
+          "value": 27.96,
+          "timestamp": "2026-12-14T21:04:33.077624"
+        },
+        {
+          "segment_id": 11,
+          "metric": "network_latency",
+          "value": 177.5,
+          "timestamp": "2026-12-14T21:04:28.328899"
+        },
+        {
+          "segment_id": 7,
+          "metric": "occupancy",
+          "value": 53.76,
+          "timestamp": "2026-12-14T21:04:25.264865"
+        },
+        {
+          "segment_id": 2,
+          "metric": "temperature",
+          "value": 26.82,
+          "timestamp": "2026-12-14T21:04:22.770477"
+        },
+        {
+          "segment_id": 9,
+          "metric": "network_latency",
+          "value": 56.34,
+          "timestamp": "2026-12-14T21:04:20.071111"
+        },
+        {
+          "segment_id": 3,
+          "metric": "network_latency",
+          "value": 183.08,
+          "timestamp": "2026-12-14T21:04:15.404601"
+        },
+        {
+          "segment_id": 8,
+          "metric": "network_latency",
+          "value": 94.11,
+          "timestamp": "2026-12-14T21:04:11.570203"
+        },
+        {
+          "segment_id": 7,
+          "metric": "electricity",
+          "value": 115.93,
+          "timestamp": "2026-12-14T21:04:09.405048"
+        },
+        {
+          "segment_id": 3,
+          "metric": "temperature",
+          "value": 18.91,
+          "timestamp": "2026-12-14T21:04:06.393312"
+        },
+        {
+          "segment_id": 8,
+          "metric": "network_latency",
+          "value": 35.29,
+          "timestamp": "2026-12-14T21:04:01.861134"
+        },
+        {
+          "segment_id": 3,
+          "metric": "occupancy",
+          "value": 168.48,
+          "timestamp": "2026-12-14T21:03:58.623878"
+        },
+        {
+          "segment_id": 6,
+          "metric": "temperature",
+          "value": 25.66,
+          "timestamp": "2026-12-14T21:03:55.585051"
+        },
+        {
+          "segment_id": 5,
+          "metric": "temperature",
+          "value": 22.43,
+          "timestamp": "2026-12-14T21:03:52.557602"
+        },
+        {
+          "segment_id": 12,
+          "metric": "electricity",
+          "value": 4.74,
+          "timestamp": "2026-12-14T21:03:48.939203"
+        },
+        {
+          "segment_id": 10,
+          "metric": "network_latency",
+          "value": 134.24,
+          "timestamp": "2026-12-14T21:03:46.827651"
+        },
+        {
+          "segment_id": 8,
+          "metric": "occupancy",
+          "value": 160.87,
+          "timestamp": "2026-12-14T21:03:43.235211"
+        },
+        {
+          "segment_id": 5,
+          "metric": "occupancy",
+          "value": 5.05,
+          "timestamp": "2026-12-14T21:03:39.528041"
+        },
+        {
+          "segment_id": 11,
+          "metric": "temperature",
+          "value": 19.83,
+          "timestamp": "2026-12-14T21:03:35.854848"
+        },
+        {
+          "segment_id": 5,
+          "metric": "temperature",
+          "value": 20.92,
+          "timestamp": "2026-12-14T21:03:33.133960"
+        },
+        {
+          "segment_id": 2,
+          "metric": "network_latency",
+          "value": 47.77,
+          "timestamp": "2026-12-14T21:03:29.437605"
+        },
+        {
+          "segment_id": 12,
+          "metric": "occupancy",
+          "value": 168.12,
+          "timestamp": "2026-12-14T21:03:26.282067"
+        },
+        {
+          "segment_id": 7,
+          "metric": "network_latency",
+          "value": 55.89,
+          "timestamp": "2026-12-14T21:03:22.106223"
+        },
+        {
+          "segment_id": 12,
+          "metric": "electricity",
+          "value": 128.93,
+          "timestamp": "2026-12-14T21:03:18.036795"
+        },
+        {
+          "segment_id": 8,
+          "metric": "electricity",
+          "value": 266.4,
+          "timestamp": "2026-12-14T21:03:13.621165"
+        },
+        {
+          "segment_id": 8,
+          "metric": "network_latency",
+          "value": 121.41,
+          "timestamp": "2026-12-14T21:03:10.102126"
+        },
+        {
+          "segment_id": 8,
+          "metric": "network_latency",
+          "value": 138.71,
+          "timestamp": "2026-12-14T21:03:06.342746"
+        },
+        {
+          "segment_id": 9,
+          "metric": "electricity",
+          "value": 490.46,
+          "timestamp": "2026-12-14T21:03:02.632040"
+        },
+        {
+          "segment_id": 1,
+          "metric": "temperature",
+          "value": 16.16,
+          "timestamp": "2026-12-14T21:02:58.714524"
+        },
+        {
+          "segment_id": 8,
+          "metric": "temperature",
+          "value": 20.89,
+          "timestamp": "2026-12-14T21:02:54.705026"
+        },
+        {
+          "segment_id": 4,
+          "metric": "occupancy",
+          "value": 24.15,
+          "timestamp": "2026-12-14T21:02:50.596228"
+        },
+        {
+          "segment_id": 2,
+          "metric": "temperature",
+          "value": 29.76,
+          "timestamp": "2026-12-14T21:02:47.137586"
+        },
+        {
+          "segment_id": 5,
+          "metric": "network_latency",
+          "value": 170.93,
+          "timestamp": "2026-12-14T21:02:43.412002"
+        },
+        {
+          "segment_id": 4,
+          "metric": "electricity",
+          "value": 144.42,
+          "timestamp": "2026-12-14T21:02:39.147082"
+        },
+        {
+          "segment_id": 6,
+          "metric": "temperature",
+          "value": 25.47,
+          "timestamp": "2026-12-14T21:02:35.755825"
+        },
+        {
+          "segment_id": 7,
+          "metric": "network_latency",
+          "value": 91.29,
+          "timestamp": "2026-12-14T21:02:30.913616"
+        },
+        {
+          "segment_id": 1,
+          "metric": "temperature",
+          "value": 19.56,
+          "timestamp": "2026-12-14T21:02:27.709631"
+        },
+        {
+          "segment_id": 10,
+          "metric": "occupancy",
+          "value": 127.18,
+          "timestamp": "2026-12-14T21:02:25.141618"
+        },
+        {
+          "segment_id": 9,
+          "metric": "electricity",
+          "value": 122.46,
+          "timestamp": "2026-12-14T21:02:20.968787"
+        },
+        {
+          "segment_id": 6,
+          "metric": "occupancy",
+          "value": 25.97,
+          "timestamp": "2026-12-14T21:02:18.504361"
+        },
+        {
+          "segment_id": 10,
+          "metric": "occupancy",
+          "value": 145.02,
+          "timestamp": "2026-12-14T21:02:15.776046"
+        },
+        {
+          "segment_id": 9,
+          "metric": "occupancy",
+          "value": 159.18,
+          "timestamp": "2026-12-14T21:02:11.320704"
+        },
+        {
+          "segment_id": 10,
+          "metric": "electricity",
+          "value": 122.26,
+          "timestamp": "2026-12-14T21:02:09.008697"
+        },
+        {
+          "segment_id": 9,
+          "metric": "temperature",
+          "value": 18.44,
+          "timestamp": "2026-12-14T21:02:05.013309"
+        },
+        {
+          "segment_id": 3,
+          "metric": "electricity",
+          "value": 142.15,
+          "timestamp": "2026-12-14T21:02:00.244522"
+        },
+        {
+          "segment_id": 11,
+          "metric": "network_latency",
+          "value": 44.97,
+          "timestamp": "2026-12-14T21:01:58.101377"
+        },
+        {
+          "segment_id": 4,
+          "metric": "occupancy",
+          "value": 140.79,
+          "timestamp": "2026-12-14T21:01:53.709002"
+        },
+        {
+          "segment_id": 8,
+          "metric": "temperature",
+          "value": 23.85,
+          "timestamp": "2026-12-14T21:01:48.950337"
+        },
+        {
+          "segment_id": 4,
+          "metric": "electricity",
+          "value": 410.75,
+          "timestamp": "2026-12-14T21:01:44.191225"
+        },
+        {
+          "segment_id": 5,
+          "metric": "electricity",
+          "value": 12.84,
+          "timestamp": "2026-12-14T21:01:41.501291"
+        },
+        {
+          "segment_id": 7,
+          "metric": "electricity",
+          "value": 195.11,
+          "timestamp": "2026-12-14T21:01:36.526336"
+        }
+      ]
+    }
+  },
+  {
+    "key": "sensor-data/campus-telemetry-baseline.json",
+    "category": "sensor-data",
+    "last_modified": "2026-12-14T20:47:15Z",
+    "storage_class": "STANDARD",
+    "encryption": "AES256",
+    "payload": {
+      "source": "LPU UrbanOps Telemetry Engine",
+      "mode": "simulation",
+      "segments_monitored": 12,
+      "highlights": [
+        {
+          "segment_id": 3,
+          "block": "Block 32 CSE Complex",
+          "temp_c": 26.4,
+          "power_kw": 318.2
+        },
+        {
+          "segment_id": 5,
+          "block": "Block 38 Admin Core",
+          "temp_c": 23.1,
+          "power_kw": 244.8
+        }
+      ]
+    }
+  },
+  {
+    "key": "reports/infrastructure-health-audit.json",
+    "category": "reports",
+    "last_modified": "2026-12-14T19:05:15Z",
+    "storage_class": "STANDARD",
+    "encryption": "AES256",
+    "payload": {
+      "report": "LPU Hybrid Cloud & Nagios Infrastructure Audit",
+      "ec2_healthy": "3/4 (1 standby worker)",
+      "ml_engines": [
+        "Isolation Forest",
+        "Local Outlier Factor"
+      ],
+      "security_posture": "Least-privilege IAM + S3 Public Access Blocked"
+    }
+  },
+  {
+    "key": "historical-monitoring/24h-cloudwatch-nagios-rollup.json",
+    "category": "historical-monitoring",
+    "last_modified": "2026-12-14T15:05:15Z",
+    "storage_class": "STANDARD_IA",
+    "encryption": "AES256",
+    "payload": {
+      "window": "24h",
+      "avg_cpu_percent": 41.8,
+      "peak_cpu_percent": 68.4,
+      "nagios_uptime_percent": 99.94
+    }
+  }
+]

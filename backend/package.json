@@ -1,0 +1,23 @@
+{
+  "name": "lpu-urbanops-ai-backend",
+  "version": "0.1.0",
+  "description": "FastAPI backend for LPU UrbanOps AI",
+  "main": "app/main.py",
+  "scripts": {
+    "start": "uvicorn app.main:app --host 0.0.0.0 --port 8000"
+  },
+  "dependencies": {
+    "fastapi": "^0.111.0",
+    "uvicorn": "^0.30.1",
+    "pydantic": "^2.8.2",
+    "sqlalchemy": "^2.0.32",
+    "databases": "^0.9.0",
+    "python-multipart": "^0.0.9",
+    "pyjwt": "^2.9.0",
+    "passlib": "^1.7.4",
+    "scikit-learn": "^1.5.0",
+    "pandas": "^2.2.2",
+    "numpy": "^1.26.4",
+    "joblib": "^1.4.2"
+  }
+}
